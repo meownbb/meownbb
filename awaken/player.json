@@ -2,7 +2,7 @@
   "login": "meownbb",
   "level": 26,
   "overall": "C",
-  "overallPercentile": 0.6918168798583005,
+  "overallPercentile": 0.6918541616138413,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 6240,
+      "value": 6246,
       "rank": "SSS",
-      "percentile": 0.9991606892326622
+      "percentile": 0.9991624896681969
     },
     {
       "code": "AGI",
@@ -83,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 3,
-      "value": 6240
+      "value": 6246
     },
     {
       "id": "unbroken",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 81
+      "value": 83
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 3,
@@ -487,17 +492,12 @@
         "date": "2026-10-16",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-15",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 11,
-    "run": 1,
+    "run": 0,
     "bestRun": 4,
-    "questsDone": 81,
+    "questsDone": 83,
     "bosses": [
       "2026-12-07",
       "2026-11-30",
@@ -517,5 +517,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-15T13:16:24.133Z"
+  "syncedAt": "2026-12-16T07:59:15.604Z"
 }
